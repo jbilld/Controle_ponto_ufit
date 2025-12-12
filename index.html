@@ -1,0 +1,45 @@
+<div class="page-title">CONTROLE DE AULAS COLETIVAS UFIT TIMBÓ</div>
+
+<div class="header">
+  <label>Professor: <input id="professor" value="JEFFERSON BILL DEUCHER"></label>
+  <label>Modalidades: <input id="modalidades" value="JIU-JITSU / JIU-JITSU KIDS / PILATES / ALONGAMENTO"></label>
+  <label>Mês/Ano: <input id="mesAno" value="11/2025"></label>
+</div>
+
+<h3>Adicionar Aula</h3>
+<div class="form">
+  <input id="dia" placeholder="Dia">
+  
+  <select id="hora">
+    <option>07h00</option>
+    <option>08h30</option>
+    <option>18h30</option>
+    <option>19h30</option>
+    <option>20h00</option>
+    <option>21h00</option>
+  </select>
+  
+  <select id="aula">
+    <option>JIUJITSU</option>
+    <option>KIDS</option>
+    <option>PILATES</option>
+    <option>ALONGAMENTO</option>
+  </select>
+  
+  <input id="nAlunos" placeholder="Nº Alunos">
+  <input id="nAulas" type="number" placeholder="Nº Aulas">
+  <input id="obs" placeholder="Observação">
+  <button onclick="adicionar()">Adicionar</button>
+</div>
+
+<table id="tabela">
+  <thead>
+    <tr>
+      <th>DIA</th><th>HORA</th><th>AULA</th><th>Nº ALUNOS</th><th>Nº AULAS</th><th>OBSERVAÇÃO</th>
+    </tr>
+  </thead>
+  <tbody></tbody>
+</table>
+
+<div id="total">TOTAL DE AULAS NO MÊS: 0</div>
+<button onclick="exportarPDF()">Exportar PDF</button>
